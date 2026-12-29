@@ -4,6 +4,10 @@
 
 *Milieu* (from Claude Bernard’s *milieu intérieur*) denotes the local cellular and spatial context in which a perturbation acts. MILIEU models perturbation responses as **context-conditioned operators** on control-referenced expression change, with a shared formulation for dissociated Perturb-seq and spatial transcriptomics.
 
+![MILIEU model structure](docs/figures/MILIEU-STRUCTURE_PAN_Yao_et_al.jpg)
+
+*Model overview (manuscript Fig. 1a–b). Full-resolution file: [`docs/figures/MILIEU-STRUCTURE_PAN_Yao_et_al.jpg`](docs/figures/MILIEU-STRUCTURE_PAN_Yao_et_al.jpg).*
+
 This repository accompanies the manuscript under review. It provides **benchmark result tables**, **CSV files to replay main and supplementary figures**, and **short demos** (matplotlib bar replay + infer-only on a small Essential slice).
 
 Repository: https://github.com/EgoPANY/MILIEU
@@ -40,6 +44,7 @@ examples/demo/       Figure replay and inference scripts (see docs/DEMO.md)
 data/manuscript/     Result tables
 data/figure_tables/  Figure replay CSV
 data/demo/sc/        Demo pack and checkpoint
+docs/figures/        Model structure figure (README)
 docs/DEMO.md
 requirements-demo.txt
 ```
